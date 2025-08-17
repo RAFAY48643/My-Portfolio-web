@@ -1,0 +1,309 @@
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ 
+ body{
+    font-family: Arial, Helvetica, sans-serif ;
+    height: 1000px;
+    background-color:  rgb(198, 246, 254);
+}
+
+
+
+nav{
+    background:linear-gradient( rgb(0,132,251) , rgb(0,183,218) );
+    width: 100%;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    flex-wrap: wrap;
+}
+
+nav h1{
+  color: white;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+}
+
+.lists{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+#toggler,label{
+    display: none;
+}
+
+
+@media screen and (max-width:650px) {
+    
+    .menu{
+        overflow: hidden;
+        max-height: 0;
+        width: 100%;
+    }
+   
+    label{
+         display: inline-flex;
+    }
+
+    label{
+        color: white;
+    }
+
+
+    #toggler:checked ~ .menu{
+        max-height: 100%;
+    }
+    
+    .lists{
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+}
+
+
+
+
+
+.grid-container{
+    margin-top: 70px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows:350px 400px 100px 200px 100px 250px;
+}
+
+ .container1{
+    background: linear-gradient( rgb(0,132,251) , rgb(0,183,218)) ;
+    grid-column: 1/5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    text-align: center;
+    
+} 
+
+
+.container1 button{
+    background: linear-gradient(   rgb(0,183,218) ,rgb(0,132,251) , rgb(15, 118, 209) ) ;
+    border: none;
+    padding: 10px 20px 10px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition-property: all;
+    transition-duration: 0.5s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.container1 button:hover{
+   background:linear-gradient( rgb(0,132,251) , rgb(0,183,218));
+   transform: scale(1.2);
+}
+
+
+.container2{
+    grid-column: 1/5;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+.container2 .item1{
+    border: 15px solid  black  ;
+    width: 220px;
+    height: 220px;
+    border-radius: 150px;
+    margin-left: 3%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container2 .item1 img{
+    width:90% ;
+    height: 90%;
+    border-radius: 500px;
+}
+
+.container2 #item2-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    margin-left: 40px;
+}
+
+#item2-text p {
+    line-height: 30px;
+}
+
+.for3rdcontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: 1/5;
+}
+
+.container3{
+    grid-column: 1/5;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.container3 img{
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    transition-property: all;
+    transition-duration: 0.5s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.container3 img:hover{
+    transform: scale(1.1);
+}
+
+@media (min-width:580px) and (max-width:1000px) {
+
+    .container3{
+    grid-column: 1/5;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+   
+    .grid-container{
+    margin-top: 70px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows:350px 400px 100px 400px 100px 250px;
+}
+     
+}
+@media (min-width:100px) and (max-width:579px) {
+
+    .container3{
+    grid-column: 1/5;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+   
+    .grid-container{
+    margin-top: 70px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows:350px 400px 100px 780px 100px 250px;
+}
+     
+}
+
+.container3 .itemcontainer1{
+    background-color: antiquewhite;
+    width: 280px;
+    height: 180px;
+    
+}
+.container3 .itemcontainer2{
+    background-color: antiquewhite;
+    width: 280px;
+    height: 180px;
+    
+}
+.container3 .itemcontainer3{
+    background-color: antiquewhite;
+    width: 280px;
+    height: 180px;
+    
+}
+.container3 .itemcontainer4{
+    background-color: antiquewhite;
+    width: 280px;
+    height: 180px;
+    
+}
+
+.for4thcontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: 1/5;
+    margin-top: 20px;
+}
+
+.container4{
+    grid-column: 1/5;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.container4 input{
+    padding: 10px;
+    width: 100%;
+}
+
+
+.container4 .con4-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.con4-button button{
+    padding: 10px 20px 10px 20px;
+     background: linear-gradient(   rgb(0,183,218) ,rgb(0,132,251) , rgb(15, 118, 209) ) ;
+    border-radius: 10px;
+    border: none;
+     cursor: pointer;
+    transition-property: all;
+    transition-duration: 0.5s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+    font-weight: bold;
+}
+
+.con4-button button:hover{
+   background:linear-gradient( rgb(0,132,251) , rgb(0,183,218) );
+   transform: scale(1.2);
+}
+
+
+footer{
+    background:linear-gradient( rgb(0,132,251) , rgb(0,183,218));
+    color: white;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
